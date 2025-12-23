@@ -1,10 +1,10 @@
 import dotenv from "dotenv";
 dotenv.config();
-
 import express from "express";
-import connectDB from "./config/db.js";
+import connectDB from "./db/db.js";
 import { routes } from "./routes/index.js";
 import bodyParser from "body-parser";
+import * as admin from 'firebase-admin';
 
 const app = express();
 const PORT = 8080;
