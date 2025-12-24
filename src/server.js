@@ -4,8 +4,12 @@ import express from "express";
 import connectDB from "./db/db.js";
 import { routes } from "./routes/index.js";
 import bodyParser from "body-parser";
-import * as admin from 'firebase-admin';
-import credentials from './credentials.json';
+import admin from 'firebase-admin';
+import fs from "fs";
+
+const credentials = JSON.parse(
+  fs.readFileSync(new URL("./credentials.json", import.meta.url))
+);
 
 admin.initializeApp({
   credential: admin.credential.cert(credentials)
