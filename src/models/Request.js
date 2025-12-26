@@ -1,9 +1,22 @@
-import mongoose from 'mongoose';
+import mongoose from "mongoose";
 
-const requestSchema = new mongoose.Schema({
-  _id: { type: String },
-  userId: { type: String, ref: 'User', required: true },
-  groupId: { type: String, ref: 'Group', required: true },
-}, { timestamps: true });
+const RequestSchema = new mongoose.Schema(
+  {
+    requestId: {
+      type: String,
+      required: true,
+      unique: true,
+    },
+    userId: {
+      type: String,
+      required: true, // Firebase UID
+    },
+    groupId: {
+      type: String,
+      required: true, // groupId string
+    },
+  },
+  { timestamps: true }
+);
 
-export default mongoose.model("Request", requestSchema);
+export default mongoose.model("Request", RequestSchema);

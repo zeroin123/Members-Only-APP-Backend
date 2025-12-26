@@ -7,32 +7,32 @@ const USER_ID_2 = 'VoZPiNbGTWSeyL04dAkFMMO5j2G2';
 const USER_ID_3 = 'hdMuYNGKKSOfPkNJLBmSHHRPrh73';
 
 export const groups = [{
-    id: GROUP_ID_1,
+    groupId: GROUP_ID_1,
     name: 'The Cool People Group',
     ownerId: USER_ID_1,
     members: [USER_ID_1, USER_ID_3],
 }, {
-    id: GROUP_ID_2,
+    groupId: GROUP_ID_2,
     name: 'Programmers Unite',
     ownerId: USER_ID_2,
     members: [USER_ID_2, USER_ID_1],
 }, {
-    id: GROUP_ID_3,
+    groupId: GROUP_ID_3,
     name: 'DIYers Group',
     ownerId: USER_ID_3,
     members: [USER_ID_3, USER_ID_2],
 }];
 
 export const requests = [{
-    id: '123',
+    requestId: '123',
     userId: USER_ID_3,
     groupId: GROUP_ID_2,
 }, {
-    id: '234',
+    requestId: '234',
     userId: USER_ID_1,
     groupId: GROUP_ID_3,
 }, {
-    id: '345',
+    requestId: '345',
     userId: USER_ID_2,
     groupId: GROUP_ID_1,
 }];
@@ -64,15 +64,15 @@ export const messages = [{
 }];
 
 export const users = [{
-    id: USER_ID_1,
+    uid: USER_ID_1,
     email: 'vhugo@gmail.com',
     fullName: 'Victor Hugo',
 }, {
-    id: USER_ID_2,
+    uid: USER_ID_2,
     email: 'jsmith@gmail.com',
     fullName: 'John Smith',
 }, {
-    id: USER_ID_3,
+    uid: USER_ID_3,
     email: 'hjones@gmail.com',
     fullName: 'Hannah Jones',
 }];
